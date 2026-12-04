@@ -7,6 +7,10 @@
   <meta name="keywords" content="Menna Galal, Laravel Developer, PHP Developer, Full Stack Developer, Backend Developer, Egypt">
   <meta name="author" content="Menna Galal Mohamed">
   <meta name="theme-color" content="#0b1020">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Menna Galal | Laravel &amp; PHP Full Stack Developer">
+  <meta property="og:description" content="Laravel / PHP developer building e-commerce platforms, REST APIs and transaction-safe business logic. See CommerceHub and the Order &amp; Promotion API.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1020'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='34' font-weight='700' text-anchor='middle' fill='%239b8cff'%3EM%3C/text%3E%3C/svg%3E">
   <title>Menna Galal | Laravel & PHP Full Stack Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -96,9 +100,7 @@
             <p>I'm a PHP / Laravel Full Stack Developer with 3+ years of experience building and maintaining commercial web applications. I've contributed to 20+ projects across company and freelance work, including e-commerce platforms and business systems.</p>
             <p>My work spans backend architecture, RESTful APIs, database relationships, payment integrations, authentication, and responsive frontend functionality. I care about clean code, performance, security, and owning a feature through delivery and production support.</p>
               <p>
-                  Recently, I've been focusing on building structured multi-vendor systems,
-                  with particular attention to product management, order workflows,
-                  database integrity, and scalable backend architecture.
+                  Recently, I've been focusing on multi-vendor systems and transaction-safe checkout flows, with particular attention to stock control, order workflows, database integrity, and reproducible Docker environments.
               </p>
             <div class="about-facts">
               <div><span class="fact-label">BASED IN</span><strong>Egypt</strong></div>
@@ -127,8 +129,8 @@
           <article class="skill-card reveal"><div class="skill-icon">▤</div><h3>Database & Performance</h3><p>MySQL · Eloquent ORM · Schema Design · Relationships · Query Optimization · Indexing · Redis · Caching · Queues</p></article>
           <article class="skill-card reveal"><div class="skill-icon">↔</div><h3>Integrations</h3><p>MyFatoorah · Stripe · Twilio · Mailgun · MetalpriceAPI · Social Login · Push Notifications</p></article>
           <article class="skill-card reveal"><div class="skill-icon">◫</div><h3>Frontend Development</h3><p>HTML · CSS · JavaScript · jQuery · Bootstrap · Responsive Interfaces</p></article>
-          <article class="skill-card reveal"><div class="skill-icon">⌁</div><h3>Tools & Workflow</h3><p>Git · GitHub · Composer · SSH · Trello · Branching · Pull Requests · Deployment</p></article>
-          <article class="skill-card reveal"><div class="skill-icon">✳</div><h3>Engineering Practices</h3><p>Clean Code · Debugging · Refactoring · Testing Support · Production Troubleshooting · AI-assisted development with code review</p></article>
+          <article class="skill-card reveal"><div class="skill-icon">⌁</div><h3>Tools & Workflow</h3><p>Git · GitHub · Docker · Laravel Sail · Composer · SSH · Trello · Branching · Pull Requests · Deployment</p></article>
+          <article class="skill-card reveal"><div class="skill-icon">✳</div><h3>Engineering Practices</h3><p>Clean Code · Debugging · Refactoring · PHPUnit Feature Testing · Production Troubleshooting · AI-assisted development with code review</p></article>
         </div>
       </div>
     </section>
@@ -137,7 +139,7 @@
       <div class="container integration-inner">
         <span class="integration-label">PLATFORMS & SERVICES I'VE WORKED WITH</span>
         <div class="integration-list">
-          <span>MyFatoorah</span><span>Stripe</span><span>Redis</span><span>Twilio</span><span>Mailgun</span><span>Sanctum</span><span>Spatie</span><span>JWT</span>
+          <span>MyFatoorah</span><span>Stripe</span><span>Redis</span><span>Twilio</span><span>Mailgun</span><span>Sanctum</span><span>Spatie</span><span>JWT</span><span>Firebase</span><span>Docker</span>
         </div>
       </div>
     </section>
@@ -148,12 +150,12 @@
         <div class="timeline">
           <article class="timeline-item reveal">
             <div class="timeline-date">APR 2023 — OCT 2026</div>
-            <div class="timeline-content"><div class="timeline-top"><div><h3>Full Stack Developer</h3><p class="company">Bluezone Web Company</p></div><span class="timeline-badge">20+ COMMERCIAL PROJECTS</span></div>
+            <div class="timeline-content"><div class="timeline-top"><div><h3>Full Stack Developer</h3><p class="company">Bluezone Web Company</p></div><span class="timeline-badge">15+ COMMERCIAL PROJECTS</span></div>
               <ul><li>Contributed to commercial e-commerce platforms and business applications, including projects delivered across admin dashboards, customer-facing websites, and backend APIs.</li><li>Developed Laravel features, REST APIs, authentication flows, authorization rules, and database workflows.</li><li>Integrated payment gateways and third-party services; implemented multilingual support and push notifications.</li><li>Improved application performance with caching, Redis, queues, indexing, and query optimization where appropriate.</li><li>Owned feature delivery, bug fixing, deployment, maintenance, and production troubleshooting across backend and frontend tasks.</li></ul>
             </div>
           </article>
           <article class="timeline-item reveal">
-            <div class="timeline-date">DEC 2022 — 2023</div>
+            <div class="timeline-date">DEC 2022 — MAR 2023</div>
             <div class="timeline-content"><div class="timeline-top"><div><h3>Freelance Full Stack Developer</h3><p class="company">Independent Projects</p></div></div>
               <ul><li>Built and delivered web applications for local and international clients across different business domains.</li><li>Developed Laravel REST APIs and authentication flows using Breeze, Sanctum, and JWT.</li><li>Created responsive interfaces and customized Laravel packages to meet project requirements.</li></ul>
             </div>
@@ -193,7 +195,7 @@
                               <div class="dashboard-main">
                                   <div class="dashboard-heading">
                                       Dashboard Overview
-                                      <small>ADMIN PANEL</small>
+                                      <small>ADMIN PANEL · SAMPLE DATA</small>
                                   </div>
 
                                   <div class="dashboard-stats">
@@ -341,11 +343,123 @@
                               <span>REST APIs</span>
                           </div>
 
+                          <a class="project-link"
+                             href="https://github.com/mennaglal/commercehub"
+                             target="_blank"
+                             rel="noopener">
+                              View on GitHub <span>↗</span>
+                          </a>
+
                       </div>
                   </article>
 
 
-                  <!-- 02 - GreatRead -->
+                  <!-- 02 - E-Commerce Order & Promotion API -->
+                  <article class="project-card project-api project-wide reveal">
+
+                      <div class="project-art">
+                          <div class="api-top">
+                              <span class="api-request">POST /api/checkout</span>
+                              <span class="api-status">ROW LOCK · IDEMPOTENT</span>
+                          </div>
+
+                          <div class="api-scene">
+                              <div class="api-stock">
+                                  <small>STOCK BEFORE</small>
+                                  <strong>5</strong>
+                              </div>
+
+                              <div class="api-lane api-ok">
+                                  <span>Customer A buys 4</span>
+                                  <b>201 Created</b>
+                              </div>
+
+                              <div class="api-lane api-wait">
+                                  <span>Customer B buys 3 · waits for the lock</span>
+                                  <b>409 insufficient_stock</b>
+                              </div>
+
+                              <div class="api-stock api-after">
+                                  <small>STOCK AFTER</small>
+                                  <strong>1</strong>
+                              </div>
+                          </div>
+
+                          <div class="api-caption">
+                              TWO CHECKOUTS · ONE SHARED STOCK · NEVER NEGATIVE
+                          </div>
+                      </div>
+
+                      <div class="project-info">
+
+                          <div class="project-meta">
+                              <span>02</span>
+                              <span>BACKEND CASE STUDY · ORDERS &amp; PROMOTIONS</span>
+                          </div>
+
+                          <h3>E-Commerce Order &amp; Promotion API</h3>
+
+                          <p>
+                              A Laravel REST API for a small store: cart, promotion
+                              codes, checkout and order cancellation. It is built around
+                              three rules: never oversell stock, never trust prices sent
+                              by the client, and make checkout safe to retry.
+                          </p>
+
+                          <ul class="project-highlights">
+                              <li>
+                                  <strong>Atomic checkout:</strong>
+                                  one transaction with row locks taken in a fixed order,
+                                  and price and stock re-read after the lock.
+                              </li>
+                              <li>
+                                  <strong>Idempotent requests:</strong>
+                                  an Idempotency-Key with a unique index, so a retry never
+                                  creates a second order or removes stock twice.
+                              </li>
+                              <li>
+                                  <strong>Promotion codes:</strong>
+                                  percentage or fixed value, minimum cart, maximum
+                                  discount, date window, and total and per-customer limits.
+                              </li>
+                              <li>
+                                  <strong>Order snapshots and cancellation:</strong>
+                                  name, SKU and price are saved at purchase; cancelling
+                                  restores stock exactly once.
+                              </li>
+                              <li>
+                                  <strong>Performance and reliability:</strong>
+                                  Redis-cached product list with database fallback, queued
+                                  confirmation e-mails, rate limiting and composite indexes.
+                              </li>
+                              <li>
+                                  <strong>Tested and documented:</strong>
+                                  PHPUnit feature tests, a Postman collection, and a Docker
+                                  (Laravel Sail) setup with the app, MySQL, Redis and phpMyAdmin.
+                              </li>
+                          </ul>
+
+                          <div class="tag-list">
+                              <span>PHP</span>
+                              <span>Laravel 12</span>
+                              <span>MySQL</span>
+                              <span>Redis</span>
+                              <span>Sanctum</span>
+                              <span>PHPUnit</span>
+                              <span>Docker</span>
+                          </div>
+
+                          <a class="project-link"
+                             href="https://github.com/mennaglal/e-commerce-order-promotion-api"
+                             target="_blank"
+                             rel="noopener">
+                              View on GitHub <span>↗</span>
+                          </a>
+
+                      </div>
+                  </article>
+
+                  <!-- 03 - GreatRead -->
                   <article class="project-card reveal">
                       <div class="project-art art-greatread">
                           <div class="book-stack">
@@ -358,7 +472,7 @@
 
                       <div class="project-info">
                           <div class="project-meta">
-                              <span>02</span>
+                              <span>03</span>
                               <span>CONTENT PLATFORM</span>
                           </div>
 
@@ -384,7 +498,7 @@
                       </div>
                   </article>
 
-                  <!-- 03 - HUB49 -->
+                  <!-- 04 - HUB49 -->
                   <article class="project-card reveal">
                       <div class="project-art art-hub">
                           <div class="hub-circle">H<span>49</span></div>
@@ -396,7 +510,7 @@
 
                       <div class="project-info">
                           <div class="project-meta">
-                              <span>03</span>
+                              <span>04</span>
                               <span>BRANDING / SERVICES</span>
                           </div>
 
@@ -422,7 +536,7 @@
                       </div>
                   </article>
 
-                  <!-- 04 - ElmalahTour -->
+                  <!-- 05 - ElmalahTour -->
                   <article class="project-card reveal">
                       <div class="project-art art-tour">
                           <div class="tour-sun"></div>
@@ -433,7 +547,7 @@
 
                       <div class="project-info">
                           <div class="project-meta">
-                              <span>04</span>
+                              <span>05</span>
                               <span>TOURISM PLATFORM</span>
                           </div>
 
@@ -459,7 +573,7 @@
                       </div>
                   </article>
 
-                  <!-- 05 - Graduation Project -->
+                  <!-- 06 - Graduation Project -->
                   <article class="project-card project-wide reveal">
                       <div class="project-art art-research">
                           <div class="signal-bars">
@@ -475,7 +589,7 @@
 
                       <div class="project-info">
                           <div class="project-meta">
-                              <span>05</span>
+                              <span>06</span>
                               <span>GRADUATION PROJECT / RESEARCH</span>
                           </div>
 
@@ -508,9 +622,9 @@
               </div>
 
               <p class="projects-note">
-                  Some commercial work was delivered as part of a team or under
-                  client/company ownership. Project links and additional case studies
-                  can be added when they are publicly shareable.
+                  CommerceHub and the Order &amp; Promotion API are personal projects with public
+                  source code. Some commercial work was delivered as part of a team or under
+                  client/company ownership, so those projects are described but not linked.
               </p>
 
           </div>
@@ -531,8 +645,8 @@
       <div class="container education-grid">
         <div class="section-heading reveal"><span class="section-index">06 / EDUCATION</span><h2>Always <span class="gradient-text">learning.</span></h2></div>
         <div class="education-column">
-          <div class="education-card reveal"><div class="education-icon">⌂</div><div><span class="education-date">2022</span><h3>Bachelor of Computer Science</h3><p>Ain Shams University</p><span class="education-grade">Graduation Project — Excellent</span></div></div>
-          <div class="language-card reveal"><span class="section-index">LANGUAGES</span><div><strong>Arabic</strong><span>Native</span></div><div><strong>English</strong><span>Professional working proficiency</span></div></div>
+          <div class="education-card reveal"><div class="education-icon">⌂</div><div><span class="education-date">JUL 2022</span><h3>Bachelor of Computer Science</h3><p>Ain Shams University</p><span class="education-grade">Graduation Project — Excellent</span></div></div>
+          <div class="language-card reveal"><span class="section-index">LANGUAGES</span><div><strong>Arabic</strong><span>Native</span></div><div><strong>English</strong><span>Intermediate</span></div></div>
         </div>
       </div>
     </section>
@@ -544,8 +658,7 @@
           <h2>Have a project in mind?<br><span class="gradient-text">Let's build something good.</span></h2>
           <p>I'm open to opportunities and collaborations where I can contribute, learn, and build useful products.</p>
           <a class="btn-primary-custom" href="mailto:mennagalal0193@gmail.com">Say hello <span>↗</span></a>
-          <div class="contact-details"><a href="mailto:mennagalal0193@gmail.com">mennagalal0193@gmail.com</a><a href="tel:+201555934133">+20 155 593 4133</a><span>Egypt</span></div>
-          <div class="contact-social-note">GitHub & LinkedIn profile links can be added here once you share the exact URLs.</div>
+          <div class="contact-details"><a href="mailto:mennagalal0193@gmail.com">mennagalal0193@gmail.com</a><a href="tel:+201555934133">+20 155 593 4133</a><a href="https://github.com/mennaglal" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/mennagalalmohamed" target="_blank" rel="noopener">LinkedIn</a><span>Egypt</span></div>
         </div>
       </div>
     </section>

@@ -1,22 +1,33 @@
 # Menna Galal — Developer Portfolio
 
-A responsive dark portfolio built with HTML, CSS, vanilla JavaScript, and Bootstrap 5.
+A responsive dark portfolio built with HTML, CSS, vanilla JavaScript and Bootstrap 5.
+
+**Live projects shown**
+- [CommerceHub](https://github.com/mennaglal/commercehub): multi-vendor e-commerce platform.
+- [E-Commerce Order & Promotion API](https://github.com/mennaglal/e-commerce-order-promotion-api): Laravel API with atomic, idempotent checkout, promotion codes and a Docker (Laravel Sail) setup.
 
 ## Files
-- `index.html` — portfolio content and sections
-- `styles.css` — custom responsive dark theme
-- `script.js` — mobile navigation and scroll reveal
-- `assets/` — add your CV PDF and any optional assets here
+- `index.html`: portfolio content and sections
+- `styles.css`: custom responsive dark theme
+- `script.js`: mobile navigation and scroll reveal
+- `assets/menna-galal-cv.pdf`: the résumé linked from the hero section (replace it whenever the CV changes)
 
-## Before publishing
-1. Add your CV as `assets/menna-galal-cv.pdf`.
-2. Confirm the phone number and email in `index.html`.
-3. Add your real GitHub and LinkedIn links when you decide where to display them.
-4. Add public project/demo/repository links only where you are allowed to share the work.
-5. If you want a profile photo, we can add it later; the current hero uses a code-inspired visual so the page works without a photo.
+## Updating the content
+- **CV:** overwrite `assets/menna-galal-cv.pdf` and keep the same file name.
+- **Contact details:** the e-mail and phone are in the contact section of `index.html`.
+- **A new project:** copy an existing `<article class="project-card ...">` block, change the text, and renumber the `project-meta` labels.
+- Keep dates and numbers (years of experience, number of projects, English level) the same as in the CV.
 
 ## Run locally
 Open `index.html` in a browser. For a local server, use the VS Code Live Server extension or:
-`python -m http.server 8000`
+
+```bash
+python -m http.server 8000
+```
 
 Bootstrap and Google Fonts are loaded from CDNs, so an internet connection is needed for those external assets.
+
+## Publish (GitHub Pages)
+1. Push the repository to GitHub.
+2. In the repository, open *Settings > Pages*, choose the `main` branch and the root folder, and save.
+3. The site is served at `https://<username>.github.io/<repository>/`.
