@@ -7,7 +7,7 @@ A responsive dark portfolio built with HTML, CSS, vanilla JavaScript and Bootstr
 - [E-Commerce Order & Promotion API](https://github.com/mennaglal/e-commerce-order-promotion-api): Laravel API with atomic, idempotent checkout, promotion codes and a Docker (Laravel Sail) setup.
 
 ## Files
-- `index.html`: portfolio content and sections
+- `index.html`: portfolio content and sections (including the **Commercial Work** section for company projects, shown without names or links)
 - `styles.css`: custom responsive dark theme
 - `script.js`: mobile navigation and scroll reveal
 - `assets/menna-galal-cv.pdf`: the résumé linked from the hero section (replace it whenever the CV changes)
@@ -15,7 +15,8 @@ A responsive dark portfolio built with HTML, CSS, vanilla JavaScript and Bootstr
 ## Updating the content
 - **CV:** overwrite `assets/menna-galal-cv.pdf` and keep the same file name.
 - **Contact details:** the e-mail and phone are in the contact section of `index.html`.
-- **A new project:** copy an existing `<article class="project-card ...">` block, change the text, and renumber the `project-meta` labels.
+- **A new personal project:** copy an existing `<article class="project-card ...">` block, change the text, and renumber the `project-meta` labels.
+- **A new company project:** copy an `<article class="work-card reveal">` block inside `#commercial` and keep the name generic (no client name, URL or screenshots).
 - Keep dates and numbers (years of experience, number of projects, English level) the same as in the CV.
 
 ## Run locally
