@@ -32,7 +32,6 @@
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#experience">Experience</a>
-        <a href="#commercial">Commercial work</a>
         <a href="#projects">Projects</a>
         <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
       </div>
@@ -56,7 +55,7 @@
             <a class="btn-text" href="assets/menna-galal-cv.pdf" target="_blank" rel="noopener">View résumé <span>↓</span></a>
           </div>
           <div class="hero-meta">
-            <div><strong>3+ <small>yrs</small></strong><span>Professional experience</span></div>
+            <div><strong>4 <small>yrs</small></strong><span>Professional experience</span></div>
             <div><strong>20+ </strong><span>Projects contributed to</span></div>
             <div><strong>15+ </strong><span>Commercial projects at Bluezone</span></div>
           </div>
@@ -98,7 +97,7 @@
         <div class="about-grid">
           <div class="about-lead reveal"><p class="large-copy">I turn business requirements into <span>maintainable, useful software.</span></p></div>
           <div class="about-body reveal">
-            <p>I'm a PHP / Laravel Full Stack Developer with 3+ years of experience building and maintaining commercial web applications. I've contributed to 20+ projects across company and freelance work, including e-commerce platforms and business systems.</p>
+            <p>I'm a PHP / Laravel Full Stack Developer with 4 years of hands-on experience building and maintaining commercial web applications. I've contributed to 20+ projects across company and freelance work, including e-commerce platforms and business systems.</p>
             <p>My work spans backend architecture, RESTful APIs, database relationships, payment integrations, authentication, and responsive frontend functionality. I care about clean code, performance, security, and owning a feature through delivery and production support.</p>
               <p>
                   Recently, I've been focusing on multi-vendor systems and transaction-safe checkout flows, with particular attention to stock control, order workflows, database integrity, and reproducible Docker environments.
@@ -152,7 +151,7 @@
           <article class="timeline-item reveal">
             <div class="timeline-date">APR 2023 — OCT 2026</div>
             <div class="timeline-content"><div class="timeline-top"><div><h3>Full Stack Developer</h3><p class="company">Bluezone Web Company</p></div><span class="timeline-badge">15+ COMMERCIAL PROJECTS</span></div>
-              <ul><li>Contributed to commercial e-commerce platforms, marketplaces and business applications, delivered across admin dashboards, customer-facing websites and mobile REST APIs. <a href="#commercial" class="inline-link">See the project breakdown ↓</a></li><li>Developed Laravel features, REST APIs, authentication flows, authorization rules, and database workflows.</li><li>Integrated payment gateways, buy-now-pay-later providers, warehouse and fulfilment APIs and other third-party services; implemented multilingual and multi-currency support and push notifications.</li><li>Improved application performance with caching, Redis, queues, indexing, and query optimization where appropriate.</li><li>Owned feature delivery, bug fixing, deployment, maintenance, and production troubleshooting across backend and frontend tasks.</li></ul>
+              <ul><li>Contributed to commercial e-commerce platforms, marketplaces and business applications, delivered across admin dashboards, customer-facing websites and mobile REST APIs. <a href="#projects" class="inline-link">See the project breakdown ↓</a></li><li>Developed Laravel features, REST APIs, authentication flows, authorization rules, and database workflows.</li><li>Integrated payment gateways, buy-now-pay-later providers, warehouse and fulfilment APIs and other third-party services; implemented multilingual and multi-currency support and push notifications.</li><li>Improved application performance with caching, Redis, queues, indexing, and query optimization where appropriate.</li><li>Owned feature delivery, bug fixing, deployment, maintenance, and production troubleshooting across backend and frontend tasks.</li></ul>
             </div>
           </article>
           <article class="timeline-item reveal">
@@ -165,202 +164,13 @@
       </div>
     </section>
 
-    <section class="section-pad section-border" id="commercial">
-      <div class="container">
-        <div class="section-heading reveal">
-          <span class="section-index">04 / COMMERCIAL WORK</span>
-          <h2>Projects delivered at <span class="gradient-text">Bluezone Web Company.</span></h2>
-          <p>A cross-section of the commercial projects I worked on as part of the company team, across e-commerce, marketplaces, classifieds, real estate and warehouse integrations. Client names and links are withheld, so each project is described by what it does and how it was built.</p>
-        </div>
-        <div class="work-stats reveal">
-          <div><strong>10</strong><span>Company projects shown</span></div>
-          <div><strong>6</strong><span>Business domains</span></div>
-          <div><strong>8</strong><span>Mobile / REST API backends</span></div>
-          <div><strong>12+</strong><span>Payment, warehouse &amp; messaging integrations</span></div>
-        </div>
-        <div class="work-grid">
-                  <article class="work-card reveal">
-                      <div class="work-top">
-                          <span class="work-num">C01</span>
-                          <span class="work-domain">E-COMMERCE · JEWELRY</span>
-                          <span class="work-badge">COMPANY PROJECT</span>
-                      </div>
-                      <h3>Gold &amp; Silver Jewelry Store</h3>
-                      <p class="work-intro">A multi-currency jewelry store where prices follow the gold and silver market instead of being typed in by hand.</p>
-                      <ul class="project-highlights">
-                          <li><strong>Live metal pricing:</strong> a service reads gold and silver ounce prices from MetalpriceAPI, converts them to per-gram prices for every karat (24K down to 10K) and silver purity, and refreshes them every 5 minutes behind an atomic cache lock so concurrent visitors never trigger duplicate API calls.</li>
-                          <li><strong>Weight-based variants:</strong> each variant price is its weight multiplied by the current price per gram of its karat, with an optional design cost added to the cart and order.</li>
-                          <li><strong>Storefront:</strong> multi-country and multi-currency display, Arabic / English, search, quick view, favorites and a session cart.</li>
-                          <li><strong>Checkout:</strong> coupon rules (fixed or percentage, minimum order, maximum discount, usage count), city-based shipping, MyFatoorah or cash, and order creation inside a database transaction with payment callbacks.</li>
-                          <li><strong>Admin dashboard:</strong> products and variants, brands, banners, currencies, countries and cities, coupons, orders and admins.</li>
-                      </ul>
-                      <div class="tag-list"><span>Laravel 12</span><span>MySQL</span><span>MyFatoorah</span><span>MetalpriceAPI</span><span>Multi-currency</span><span>AR / EN</span></div>
-                  </article>
-                  <article class="work-card reveal">
-                      <div class="work-top">
-                          <span class="work-num">C02</span>
-                          <span class="work-domain">MARKETPLACE · MOBILE API</span>
-                          <span class="work-badge">COMPANY PROJECT</span>
-                      </div>
-                      <h3>Multi-Vendor Fashion Marketplace</h3>
-                      <p class="work-intro">A marketplace that connects many vendors, brands and malls with customers through a website, a mobile REST API and an admin dashboard. The largest codebase in this list.</p>
-                      <ul class="project-highlights">
-                          <li><strong>Vendor workspace:</strong> vendors manage their own products, sizes, colors, stock and orders, while the admin controls roles, permissions and per-country shipping.</li>
-                          <li><strong>Wallet and split payments:</strong> a wallet balance can be combined with KNET or Tabby for the remainder, with the wallet deducted only after the payment callback succeeds.</li>
-                          <li><strong>Growth tools:</strong> blogger coupons with commission tracking, ratings and likes, a short-video discover feed with views, likes and shares, ads, sliders and bundled boxes with their own orders.</li>
-                          <li><strong>Custom designs:</strong> customers browse and request designs and rate them.</li>
-                          <li><strong>Operations:</strong> an inventory and restock view, vendor sales reports, vendor payment records with confirmation, and Excel bulk imports.</li>
-                          <li><strong>Background work:</strong> queued image processing with retries, plus queued and scheduled push notifications through Firebase Cloud Messaging.</li>
-                          <li><strong>Mobile API:</strong> JWT authentication, social login, verification codes and account removal.</li>
-                      </ul>
-                      <div class="tag-list"><span>Laravel 11</span><span>JWT</span><span>Sanctum</span><span>FCM</span><span>KNET</span><span>Tabby</span><span>Queues</span><span>Excel import</span></div>
-                  </article>
-                  <article class="work-card reveal">
-                      <div class="work-top">
-                          <span class="work-num">C03</span>
-                          <span class="work-domain">MARKETPLACE · DIRECTORY · CMS</span>
-                          <span class="work-badge">COMPANY PROJECT</span>
-                      </div>
-                      <h3>Home Décor Marketplace &amp; Professionals Directory</h3>
-                      <p class="work-intro">A home décor marketplace combined with a directory of design professionals and a separate marketing website that the client edits from the dashboard.</p>
-                      <ul class="project-highlights">
-                          <li><strong>Marketplace:</strong> vendors, product variants, wallet, coupons, KNET and Tabby payments, design requests with ratings, and push notifications.</li>
-                          <li><strong>Professionals directory:</strong> specializations, professional profiles with portfolio galleries, and search by specialization, country and area.</li>
-                          <li><strong>Marketing website CMS:</strong> blogs, team, gallery, clients, features, categories, about, contact and settings, all managed from the admin panel.</li>
-                          <li><strong>Access:</strong> Sanctum and JWT APIs, Google and Apple login, and role-based admin permissions.</li>
-                      </ul>
-                      <div class="tag-list"><span>Laravel 8</span><span>Sanctum</span><span>JWT</span><span>Google / Apple login</span><span>KNET</span><span>Tabby</span><span>FCM</span></div>
-                  </article>
-                  <article class="work-card reveal">
-                      <div class="work-top">
-                          <span class="work-num">C04</span>
-                          <span class="work-domain">MARKETPLACE · BRANDS</span>
-                          <span class="work-badge">COMPANY PROJECT</span>
-                      </div>
-                      <h3>Multi-Brand Fashion Marketplace</h3>
-                      <p class="work-intro">A brand-centric marketplace in which every brand registers, gets its own dashboard and sells to customers through the website and a mobile API.</p>
-                      <ul class="project-highlights">
-                          <li><strong>Brand onboarding:</strong> brand self-registration through the API, a dedicated brand dashboard and brand-specific shipping countries and cities.</li>
-                          <li><strong>Catalogue and orders:</strong> products with sizes and colors, wallet payments, KNET and Tabby payment methods, coupons and order management for both brands and admin.</li>
-                          <li><strong>Engagement:</strong> custom design requests with ratings, bundled boxes, home-screen sections and Firebase push notifications.</li>
-                          <li><strong>Back office:</strong> role and permission management, Excel product and user imports, and multi-guard authentication.</li>
-                      </ul>
-                      <div class="tag-list"><span>Laravel 8</span><span>JWT</span><span>Sanctum</span><span>FCM</span><span>KNET</span><span>Tabby</span><span>Multi-guard auth</span></div>
-                  </article>
-                  <article class="work-card reveal">
-                      <div class="work-top">
-                          <span class="work-num">C05</span>
-                          <span class="work-domain">E-COMMERCE · MOBILE API</span>
-                          <span class="work-badge">COMPANY PROJECT</span>
-                      </div>
-                      <h3>Abaya &amp; Fashion Store with Mobile API</h3>
-                      <p class="work-intro">A fashion store with a customer website, an admin dashboard and a JWT-secured REST API that powers the mobile app.</p>
-                      <ul class="project-highlights">
-                          <li><strong>Mobile API:</strong> home sections, categories and sub-categories, new arrivals, offers, product details with size-to-color availability, stock check before adding to cart, ratings, wishlist, search history and per-user coupons.</li>
-                          <li><strong>Orders and payments:</strong> country and city delivery, cash and online orders, MyFatoorah and Tabby callbacks.</li>
-                          <li><strong>Catalogue tools:</strong> sizes, heights, size guides, best sellers, news and posts.</li>
-                          <li><strong>Admin:</strong> role-based access, DataTables listings, and broadcast and scheduled push notifications through Firebase.</li>
-                      </ul>
-                      <div class="tag-list"><span>Laravel 8</span><span>JWT</span><span>FCM</span><span>MyFatoorah</span><span>Tabby</span><span>DataTables</span></div>
-                  </article>
-                  <article class="work-card reveal">
-                      <div class="work-top">
-                          <span class="work-num">C06</span>
-                          <span class="work-domain">E-COMMERCE · LOYALTY</span>
-                          <span class="work-badge">COMPANY PROJECT</span>
-                      </div>
-                      <h3>Perfume &amp; Fashion Store with Cashback</h3>
-                      <p class="work-intro">An online store built around a loyalty programme and shipping rules that change by country.</p>
-                      <ul class="project-highlights">
-                          <li><strong>Cashback programme:</strong> configurable percentage, minimum order amount, activation and expiry; balances are tracked by phone number and applied at checkout up to a configurable share of the order.</li>
-                          <li><strong>Shipping rules:</strong> country and city based delivery cost with shopping discounts attached to selected countries.</li>
-                          <li><strong>Payments:</strong> cash and Tabby buy-now-pay-later.</li>
-                          <li><strong>Admin insights:</strong> monthly visitor charts and top customers by order value, plus ads, sliders, pages, sizes, weights and role-based access.</li>
-                      </ul>
-                      <div class="tag-list"><span>Laravel 8</span><span>Tabby</span><span>Cashback</span><span>DataTables</span><span>AR / EN</span></div>
-                  </article>
-                  <article class="work-card reveal">
-                      <div class="work-top">
-                          <span class="work-num">C07</span>
-                          <span class="work-domain">E-COMMERCE · BNPL · SEO</span>
-                          <span class="work-badge">COMPANY PROJECT</span>
-                      </div>
-                      <h3>Abaya Store with BNPL Payments &amp; SEO Feeds</h3>
-                      <p class="work-intro">A storefront with a public REST API for a mobile app, two buy-now-pay-later providers and search-engine feeds.</p>
-                      <ul class="project-highlights">
-                          <li><strong>REST API:</strong> catalogue by type, search, categories, pages, settings and currencies; token-based customer area with profile, wishlist and orders.</li>
-                          <li><strong>Account recovery:</strong> e-mail verification code flow for password reset.</li>
-                          <li><strong>Checkout helpers:</strong> cart price calculation, cart validation, coupon check, delivery cost by country with shopping discounts, and cashback lookup by phone number.</li>
-                          <li><strong>Taly integration:</strong> token authentication, order creation and callback / success endpoints, alongside Tabby.</li>
-                          <li><strong>SEO:</strong> Google Merchant product feed and an XML sitemap.</li>
-                      </ul>
-                      <div class="tag-list"><span>Laravel 8</span><span>REST API</span><span>Taly</span><span>Tabby</span><span>Google Merchant Feed</span><span>Sitemap</span></div>
-                  </article>
-                  <article class="work-card reveal">
-                      <div class="work-top">
-                          <span class="work-num">C08</span>
-                          <span class="work-domain">E-COMMERCE · 3PL INTEGRATION</span>
-                          <span class="work-badge">COMPANY PROJECT</span>
-                      </div>
-                      <h3>Kids’ Products Store with Warehouse Integration</h3>
-                      <p class="work-intro">An e-commerce store whose products, stock and orders stay in sync with external warehouse and fulfilment providers.</p>
-                      <ul class="project-highlights">
-                          <li><strong>Product and stock sync:</strong> model observers push new products to the fulfilment provider, update stock when the quantity changes, and re-sync when key fields (name, price, SKU, barcode, dimensions, weight) change; an Artisan command handles bulk sync.</li>
-                          <li><strong>Order fulfilment:</strong> orders are sent to the provider with retries and timeouts, and webhooks bring back statuses.</li>
-                          <li><strong>Aramex WMS:</strong> SKU, inbound stock (ASN) and sales order imports; a webhook maps warehouse statuses and updates picked, packed and shipped quantities per line, the tracking number and the label link, with a dedicated log channel.</li>
-                          <li><strong>Storefront:</strong> age-based catalogue, main and sub categories, colors, city and region shipping with delivery types, coupons with excluded categories, invoices, MyFatoorah, a Google Merchant feed and a sitemap.</li>
-                          <li><strong>Access:</strong> Sanctum REST API and admin dashboard with Firebase notifications.</li>
-                      </ul>
-                      <div class="tag-list"><span>Laravel 10</span><span>Sanctum</span><span>MyFatoorah</span><span>Aramex WMS</span><span>Webhooks</span><span>Observers</span></div>
-                  </article>
-                  <article class="work-card reveal">
-                      <div class="work-top">
-                          <span class="work-num">C09</span>
-                          <span class="work-domain">CLASSIFIEDS · SERVICES · MOBILE API</span>
-                          <span class="work-badge">COMPANY PROJECT</span>
-                      </div>
-                      <h3>Classifieds &amp; Local Services Platform</h3>
-                      <p class="work-intro">A mobile-first platform for classified ads and local businesses with a community, chat and booking features.</p>
-                      <ul class="project-highlights">
-                          <li><strong>Ads:</strong> categories, filters, reposting, paid and featured placement through MyFatoorah invoices and callbacks, comments, replies, likes, reports and favorites with notifications.</li>
-                          <li><strong>Plans and pricing:</strong> country-based subscription plans, plan features, durations and per-country ad settings managed from the admin.</li>
-                          <li><strong>Local businesses:</strong> store profiles with branches and opening hours, and appointment booking with accept, reject and finish steps.</li>
-                          <li><strong>Community:</strong> followers, user ratings, blocking and reporting, questions with comments and likes, and in-app chat rooms with unseen-message counts.</li>
-                          <li><strong>Sign-in:</strong> verification codes, pending users, Google and Apple login, SMS providers and Firebase push.</li>
-                          <li><strong>Admin:</strong> Spatie roles and moderation of reports, plans, stores and users.</li>
-                      </ul>
-                      <div class="tag-list"><span>Laravel 8</span><span>Sanctum</span><span>Spatie</span><span>MyFatoorah</span><span>Socialite</span><span>Twilio</span><span>Vonage</span><span>FCM</span></div>
-                  </article>
-                  <article class="work-card reveal">
-                      <div class="work-top">
-                          <span class="work-num">C10</span>
-                          <span class="work-domain">REAL ESTATE · CLASSIFIEDS</span>
-                          <span class="work-badge">COMPANY PROJECT</span>
-                      </div>
-                      <h3>Real Estate Classifieds Platform</h3>
-                      <p class="work-intro">A property listing platform with several ways to pay for visibility, built on a mobile API and an admin dashboard.</p>
-                      <ul class="project-highlights">
-                          <li><strong>Listing plans:</strong> country-based subscription plans with duration and allowed locations, confirmed through MyFatoorah payment callbacks that create the subscription with start and end dates.</li>
-                          <li><strong>Ad credits:</strong> credit packages that users buy and spend per ad, restricted by location.</li>
-                          <li><strong>Visibility:</strong> premium and banner listings, plus listings published by users or by admins.</li>
-                          <li><strong>Trust and moderation:</strong> account verification per category and country, reports, blocking and Spatie roles including a data-entry admin.</li>
-                          <li><strong>Engagement:</strong> chat, questions, followers, ratings and Firebase push notifications.</li>
-                          <li><strong>Maintenance:</strong> console commands for admin user creation and keeping free-listing status in sync.</li>
-                      </ul>
-                      <div class="tag-list"><span>Laravel 9</span><span>Sanctum</span><span>Spatie</span><span>MyFatoorah</span><span>Firebase</span><span>Artisan</span></div>
-                  </article>
-        </div>
-        <p class="projects-note">These are company projects: ownership belongs to the company and its clients, so they are shown without names, screenshots or source links. I am happy to walk through the architecture of any of them in an interview.</p>
-      </div>
-    </section>
-
       <section class="section-pad section-border" id="projects">
           <div class="container">
 
               <div class="section-heading reveal">
-                  <span class="section-index">05 / PERSONAL PROJECTS</span>
-                  <h2>Selected projects & <span class="gradient-text">case studies.</span></h2>
-                  <p>Public, open projects and case studies with source code, plus academic work.</p>
+                  <span class="section-index">04 / PROJECTS</span>
+                  <h2>Selected projects &amp; <span class="gradient-text">case studies.</span></h2>
+                  <p>Company projects delivered at Bluezone Web Company, plus personal projects with public source code. Company project names and links are withheld, so each is described by what it does and how it was built.</p>
               </div>
 
               <div class="projects-grid">
@@ -659,119 +469,232 @@
                       </div>
                   </article>
 
-                  <!-- 03 - GreatRead -->
-                  <article class="project-card reveal">
-                      <div class="project-art art-greatread">
-                          <div class="book-stack">
-                              <i></i><i></i><i></i>
-                          </div>
-                          <div class="art-side-note">
-                              A WORLD<br>OF STORIES
-                          </div>
+
+
+              </div>
+
+        <div class="work-stats reveal" style="margin-top:34px">
+          <div><strong>10</strong><span>Company projects shown</span></div>
+          <div><strong>6</strong><span>Business domains</span></div>
+          <div><strong>8</strong><span>Mobile / REST API backends</span></div>
+          <div><strong>12+</strong><span>Payment, warehouse &amp; messaging integrations</span></div>
+        </div>
+        <div class="work-grid">
+                  <article class="work-card reveal">
+                      <div class="work-top">
+                          <span class="work-num">C01</span>
+                          <span class="work-domain">E-COMMERCE · JEWELRY</span>
+                          <span class="work-badge">COMPANY PROJECT</span>
                       </div>
-
-                      <div class="project-info">
-                          <div class="project-meta">
-                              <span>03</span>
-                              <span>CONTENT PLATFORM</span>
-                          </div>
-
-                          <h3>GreatRead Website</h3>
-
-                          <p>
-                              A book-management platform with an admin area for managing
-                              books, categories, featured books, and quotes displayed
-                              dynamically on the frontend.
-                          </p>
-
-                          <ul class="project-highlights">
-                              <li>Dynamic content management from the dashboard</li>
-                              <li>Authentication and admin workflows</li>
-                          </ul>
-
-                          <div class="tag-list">
-                              <span>Laravel</span>
-                              <span>MySQL</span>
-                              <span>Breeze</span>
-                              <span>Cork Dashboard</span>
-                          </div>
-                      </div>
+                      <h3>Gold &amp; Silver Jewelry Store</h3>
+                      <p class="work-intro">A multi-currency jewelry store where prices follow the gold and silver market instead of being typed in by hand.</p>
+                      <ul class="project-highlights">
+                          <li><strong>Live metal pricing:</strong> a service reads gold and silver ounce prices from MetalpriceAPI, converts them to per-gram prices for every karat (24K down to 10K) and silver purity, and refreshes them every 5 minutes behind an atomic cache lock so concurrent visitors never trigger duplicate API calls.</li>
+                          <li><strong>Weight-based variants:</strong> each variant price is its weight multiplied by the current price per gram of its karat, with an optional design cost added to the cart and order.</li>
+                          <li><strong>Storefront:</strong> multi-country and multi-currency display, Arabic / English, search, quick view, favorites and a session cart.</li>
+                          <li><strong>Checkout:</strong> coupon rules (fixed or percentage, minimum order, maximum discount, usage count), city-based shipping, MyFatoorah or cash, and order creation inside a database transaction with payment callbacks.</li>
+                          <li><strong>Admin dashboard:</strong> products and variants, brands, banners, currencies, countries and cities, coupons, orders and admins.</li>
+                      </ul>
+                      <div class="tag-list"><span>Laravel 12</span><span>MySQL</span><span>MyFatoorah</span><span>MetalpriceAPI</span><span>Multi-currency</span><span>AR / EN</span></div>
                   </article>
-
-                  <!-- 04 - HUB49 -->
-                  <article class="project-card reveal">
-                      <div class="project-art art-hub">
-                          <div class="hub-circle">H<span>49</span></div>
-                          <div class="hub-lines"></div>
-                          <div class="art-side-note">
-                              IDEAS INTO<br>IDENTITY
-                          </div>
+                  <article class="work-card reveal">
+                      <div class="work-top">
+                          <span class="work-num">C02</span>
+                          <span class="work-domain">MARKETPLACE · MOBILE API</span>
+                          <span class="work-badge">COMPANY PROJECT</span>
                       </div>
-
-                      <div class="project-info">
-                          <div class="project-meta">
-                              <span>04</span>
-                              <span>BRANDING / SERVICES</span>
-                          </div>
-
-                          <h3>HUB49 — Branding Website</h3>
-
-                          <p>
-                              A platform for a Dubai-based branding company, featuring
-                              a planning and content calendar, Stripe payment integration,
-                              and email services.
-                          </p>
-
-                          <ul class="project-highlights">
-                              <li>Planning and content calendar functionality</li>
-                              <li>Payment flow and transactional email integration</li>
-                          </ul>
-
-                          <div class="tag-list">
-                              <span>Laravel</span>
-                              <span>Stripe</span>
-                              <span>Mailables</span>
-                              <span>Mailtrap</span>
-                          </div>
-                      </div>
+                      <h3>Multi-Vendor Fashion Marketplace</h3>
+                      <p class="work-intro">A marketplace that connects many vendors, brands and malls with customers through a website, a mobile REST API and an admin dashboard. The largest codebase in this list.</p>
+                      <ul class="project-highlights">
+                          <li><strong>Vendor workspace:</strong> vendors manage their own products, sizes, colors, stock and orders, while the admin controls roles, permissions and per-country shipping.</li>
+                          <li><strong>Wallet and split payments:</strong> a wallet balance can be combined with KNET or Tabby for the remainder, with the wallet deducted only after the payment callback succeeds.</li>
+                          <li><strong>Growth tools:</strong> blogger coupons with commission tracking, ratings and likes, a short-video discover feed with views, likes and shares, ads, sliders and bundled boxes with their own orders.</li>
+                          <li><strong>Custom designs:</strong> customers browse and request designs and rate them.</li>
+                          <li><strong>Operations:</strong> an inventory and restock view, vendor sales reports, vendor payment records with confirmation, and Excel bulk imports.</li>
+                          <li><strong>Background work:</strong> queued image processing with retries, plus queued and scheduled push notifications through Firebase Cloud Messaging.</li>
+                          <li><strong>Mobile API:</strong> JWT authentication, social login, verification codes and account removal.</li>
+                      </ul>
+                      <div class="tag-list"><span>Laravel 11</span><span>JWT</span><span>Sanctum</span><span>FCM</span><span>KNET</span><span>Tabby</span><span>Queues</span><span>Excel import</span></div>
                   </article>
-
-                  <!-- 05 - ElmalahTour -->
-                  <article class="project-card reveal">
-                      <div class="project-art art-tour">
-                          <div class="tour-sun"></div>
-                          <div class="tour-mountain mountain-one"></div>
-                          <div class="tour-mountain mountain-two"></div>
-                          <div class="tour-label">EXPLORE MORE</div>
+                  <article class="work-card reveal">
+                      <div class="work-top">
+                          <span class="work-num">C03</span>
+                          <span class="work-domain">MARKETPLACE · DIRECTORY · CMS</span>
+                          <span class="work-badge">COMPANY PROJECT</span>
                       </div>
-
-                      <div class="project-info">
-                          <div class="project-meta">
-                              <span>05</span>
-                              <span>TOURISM PLATFORM</span>
-                          </div>
-
-                          <h3>ElmalahTour</h3>
-
-                          <p>
-                              An admin dashboard and customer-facing website for a French
-                              tourism company, with authentication, Spatie role and
-                              permission management, and email functionality.
-                          </p>
-
-                          <ul class="project-highlights">
-                              <li>Role-based access and permission control</li>
-                              <li>Admin and customer-facing functionality</li>
-                          </ul>
-
-                          <div class="tag-list">
-                              <span>Laravel</span>
-                              <span>Spatie</span>
-                              <span>Authentication</span>
-                              <span>Email</span>
-                          </div>
-                      </div>
+                      <h3>Home Décor Marketplace &amp; Professionals Directory</h3>
+                      <p class="work-intro">A home décor marketplace combined with a directory of design professionals and a separate marketing website that the client edits from the dashboard.</p>
+                      <ul class="project-highlights">
+                          <li><strong>Marketplace:</strong> vendors, product variants, wallet, coupons, KNET and Tabby payments, design requests with ratings, and push notifications.</li>
+                          <li><strong>Professionals directory:</strong> specializations, professional profiles with portfolio galleries, and search by specialization, country and area.</li>
+                          <li><strong>Marketing website CMS:</strong> blogs, team, gallery, clients, features, categories, about, contact and settings, all managed from the admin panel.</li>
+                          <li><strong>Access:</strong> Sanctum and JWT APIs, Google and Apple login, and role-based admin permissions.</li>
+                      </ul>
+                      <div class="tag-list"><span>Laravel 8</span><span>Sanctum</span><span>JWT</span><span>Google / Apple login</span><span>KNET</span><span>Tabby</span><span>FCM</span></div>
                   </article>
+                  <article class="work-card reveal">
+                      <div class="work-top">
+                          <span class="work-num">C04</span>
+                          <span class="work-domain">MARKETPLACE · BRANDS</span>
+                          <span class="work-badge">COMPANY PROJECT</span>
+                      </div>
+                      <h3>Multi-Brand Fashion Marketplace</h3>
+                      <p class="work-intro">A brand-centric marketplace in which every brand registers, gets its own dashboard and sells to customers through the website and a mobile API.</p>
+                      <ul class="project-highlights">
+                          <li><strong>Brand onboarding:</strong> brand self-registration through the API, a dedicated brand dashboard and brand-specific shipping countries and cities.</li>
+                          <li><strong>Catalogue and orders:</strong> products with sizes and colors, wallet payments, KNET and Tabby payment methods, coupons and order management for both brands and admin.</li>
+                          <li><strong>Engagement:</strong> custom design requests with ratings, bundled boxes, home-screen sections and Firebase push notifications.</li>
+                          <li><strong>Back office:</strong> role and permission management, Excel product and user imports, and multi-guard authentication.</li>
+                      </ul>
+                      <div class="tag-list"><span>Laravel 8</span><span>JWT</span><span>Sanctum</span><span>FCM</span><span>KNET</span><span>Tabby</span><span>Multi-guard auth</span></div>
+                  </article>
+                  <article class="work-card reveal">
+                      <div class="work-top">
+                          <span class="work-num">C05</span>
+                          <span class="work-domain">E-COMMERCE · MOBILE API</span>
+                          <span class="work-badge">COMPANY PROJECT</span>
+                      </div>
+                      <h3>Abaya &amp; Fashion Store with Mobile API</h3>
+                      <p class="work-intro">A fashion store with a customer website, an admin dashboard and a JWT-secured REST API that powers the mobile app.</p>
+                      <ul class="project-highlights">
+                          <li><strong>Mobile API:</strong> home sections, categories and sub-categories, new arrivals, offers, product details with size-to-color availability, stock check before adding to cart, ratings, wishlist, search history and per-user coupons.</li>
+                          <li><strong>Orders and payments:</strong> country and city delivery, cash and online orders, MyFatoorah and Tabby callbacks.</li>
+                          <li><strong>Catalogue tools:</strong> sizes, heights, size guides, best sellers, news and posts.</li>
+                          <li><strong>Admin:</strong> role-based access, DataTables listings, and broadcast and scheduled push notifications through Firebase.</li>
+                      </ul>
+                      <div class="tag-list"><span>Laravel 8</span><span>JWT</span><span>FCM</span><span>MyFatoorah</span><span>Tabby</span><span>DataTables</span></div>
+                  </article>
+                  <article class="work-card reveal">
+                      <div class="work-top">
+                          <span class="work-num">C06</span>
+                          <span class="work-domain">E-COMMERCE · LOYALTY</span>
+                          <span class="work-badge">COMPANY PROJECT</span>
+                      </div>
+                      <h3>Perfume &amp; Fashion Store with Cashback</h3>
+                      <p class="work-intro">An online store built around a loyalty programme and shipping rules that change by country.</p>
+                      <ul class="project-highlights">
+                          <li><strong>Cashback programme:</strong> configurable percentage, minimum order amount, activation and expiry; balances are tracked by phone number and applied at checkout up to a configurable share of the order.</li>
+                          <li><strong>Shipping rules:</strong> country and city based delivery cost with shopping discounts attached to selected countries.</li>
+                          <li><strong>Payments:</strong> cash and Tabby buy-now-pay-later.</li>
+                          <li><strong>Admin insights:</strong> monthly visitor charts and top customers by order value, plus ads, sliders, pages, sizes, weights and role-based access.</li>
+                      </ul>
+                      <div class="tag-list"><span>Laravel 8</span><span>Tabby</span><span>Cashback</span><span>DataTables</span><span>AR / EN</span></div>
+                  </article>
+                  <article class="work-card reveal">
+                      <div class="work-top">
+                          <span class="work-num">C07</span>
+                          <span class="work-domain">E-COMMERCE · BNPL · SEO</span>
+                          <span class="work-badge">COMPANY PROJECT</span>
+                      </div>
+                      <h3>Abaya Store with BNPL Payments &amp; SEO Feeds</h3>
+                      <p class="work-intro">A storefront with a public REST API for a mobile app, two buy-now-pay-later providers and search-engine feeds.</p>
+                      <ul class="project-highlights">
+                          <li><strong>REST API:</strong> catalogue by type, search, categories, pages, settings and currencies; token-based customer area with profile, wishlist and orders.</li>
+                          <li><strong>Account recovery:</strong> e-mail verification code flow for password reset.</li>
+                          <li><strong>Checkout helpers:</strong> cart price calculation, cart validation, coupon check, delivery cost by country with shopping discounts, and cashback lookup by phone number.</li>
+                          <li><strong>Taly integration:</strong> token authentication, order creation and callback / success endpoints, alongside Tabby.</li>
+                          <li><strong>SEO:</strong> Google Merchant product feed and an XML sitemap.</li>
+                      </ul>
+                      <div class="tag-list"><span>Laravel 8</span><span>REST API</span><span>Taly</span><span>Tabby</span><span>Google Merchant Feed</span><span>Sitemap</span></div>
+                  </article>
+                  <article class="work-card reveal">
+                      <div class="work-top">
+                          <span class="work-num">C08</span>
+                          <span class="work-domain">E-COMMERCE · 3PL INTEGRATION</span>
+                          <span class="work-badge">COMPANY PROJECT</span>
+                      </div>
+                      <h3>Kids’ Products Store with Warehouse Integration</h3>
+                      <p class="work-intro">An e-commerce store whose products, stock and orders stay in sync with external warehouse and fulfilment providers.</p>
+                      <ul class="project-highlights">
+                          <li><strong>Product and stock sync:</strong> model observers push new products to the fulfilment provider, update stock when the quantity changes, and re-sync when key fields (name, price, SKU, barcode, dimensions, weight) change; an Artisan command handles bulk sync.</li>
+                          <li><strong>Order fulfilment:</strong> orders are sent to the provider with retries and timeouts, and webhooks bring back statuses.</li>
+                          <li><strong>Aramex WMS:</strong> SKU, inbound stock (ASN) and sales order imports; a webhook maps warehouse statuses and updates picked, packed and shipped quantities per line, the tracking number and the label link, with a dedicated log channel.</li>
+                          <li><strong>Storefront:</strong> age-based catalogue, main and sub categories, colors, city and region shipping with delivery types, coupons with excluded categories, invoices, MyFatoorah, a Google Merchant feed and a sitemap.</li>
+                          <li><strong>Access:</strong> Sanctum REST API and admin dashboard with Firebase notifications.</li>
+                      </ul>
+                      <div class="tag-list"><span>Laravel 10</span><span>Sanctum</span><span>MyFatoorah</span><span>Aramex WMS</span><span>Webhooks</span><span>Observers</span></div>
+                  </article>
+                  <article class="work-card reveal">
+                      <div class="work-top">
+                          <span class="work-num">C09</span>
+                          <span class="work-domain">CLASSIFIEDS · SERVICES · MOBILE API</span>
+                          <span class="work-badge">COMPANY PROJECT</span>
+                      </div>
+                      <h3>Classifieds &amp; Local Services Platform</h3>
+                      <p class="work-intro">A mobile-first platform for classified ads and local businesses with a community, chat and booking features.</p>
+                      <ul class="project-highlights">
+                          <li><strong>Ads:</strong> categories, filters, reposting, paid and featured placement through MyFatoorah invoices and callbacks, comments, replies, likes, reports and favorites with notifications.</li>
+                          <li><strong>Plans and pricing:</strong> country-based subscription plans, plan features, durations and per-country ad settings managed from the admin.</li>
+                          <li><strong>Local businesses:</strong> store profiles with branches and opening hours, and appointment booking with accept, reject and finish steps.</li>
+                          <li><strong>Community:</strong> followers, user ratings, blocking and reporting, questions with comments and likes, and in-app chat rooms with unseen-message counts.</li>
+                          <li><strong>Sign-in:</strong> verification codes, pending users, Google and Apple login, SMS providers and Firebase push.</li>
+                          <li><strong>Admin:</strong> Spatie roles and moderation of reports, plans, stores and users.</li>
+                      </ul>
+                      <div class="tag-list"><span>Laravel 8</span><span>Sanctum</span><span>Spatie</span><span>MyFatoorah</span><span>Socialite</span><span>Twilio</span><span>Vonage</span><span>FCM</span></div>
+                  </article>
+                  <article class="work-card reveal">
+                      <div class="work-top">
+                          <span class="work-num">C10</span>
+                          <span class="work-domain">REAL ESTATE · CLASSIFIEDS</span>
+                          <span class="work-badge">COMPANY PROJECT</span>
+                      </div>
+                      <h3>Real Estate Classifieds Platform</h3>
+                      <p class="work-intro">A property listing platform with several ways to pay for visibility, built on a mobile API and an admin dashboard.</p>
+                      <ul class="project-highlights">
+                          <li><strong>Listing plans:</strong> country-based subscription plans with duration and allowed locations, confirmed through MyFatoorah payment callbacks that create the subscription with start and end dates.</li>
+                          <li><strong>Ad credits:</strong> credit packages that users buy and spend per ad, restricted by location.</li>
+                          <li><strong>Visibility:</strong> premium and banner listings, plus listings published by users or by admins.</li>
+                          <li><strong>Trust and moderation:</strong> account verification per category and country, reports, blocking and Spatie roles including a data-entry admin.</li>
+                          <li><strong>Engagement:</strong> chat, questions, followers, ratings and Firebase push notifications.</li>
+                          <li><strong>Maintenance:</strong> console commands for admin user creation and keeping free-listing status in sync.</li>
+                      </ul>
+                      <div class="tag-list"><span>Laravel 9</span><span>Sanctum</span><span>Spatie</span><span>MyFatoorah</span><span>Firebase</span><span>Artisan</span></div>
+                  </article>
+                  <article class="work-card reveal">
+                      <div class="work-top">
+                          <span class="work-num">F01</span>
+                          <span class="work-domain">CONTENT PLATFORM</span>
+                          <span class="work-badge">FREELANCE PROJECT</span>
+                      </div>
+                      <h3>GreatRead Website</h3>
+                      <p class="work-intro">A book-management platform with an admin area for managing books, categories, featured books, and quotes displayed dynamically on the frontend.</p>
+                      <ul class="project-highlights">
+                          <li>Dynamic content management from the dashboard</li>
+                          <li>Authentication and admin workflows</li>
+                      </ul>
+                      <div class="tag-list"><span>Laravel</span><span>MySQL</span><span>Breeze</span><span>Cork Dashboard</span></div>
+                  </article>
+                  <article class="work-card reveal">
+                      <div class="work-top">
+                          <span class="work-num">F02</span>
+                          <span class="work-domain">BRANDING · SERVICES</span>
+                          <span class="work-badge">FREELANCE PROJECT</span>
+                      </div>
+                      <h3>HUB49 — Branding Website</h3>
+                      <p class="work-intro">A platform for a Dubai-based branding company, featuring a planning and content calendar, Stripe payment integration, and email services.</p>
+                      <ul class="project-highlights">
+                          <li>Planning and content calendar functionality</li>
+                          <li>Payment flow and transactional email integration</li>
+                      </ul>
+                      <div class="tag-list"><span>Laravel</span><span>Stripe</span><span>Mailables</span><span>Mailtrap</span></div>
+                  </article>
+                  <article class="work-card reveal">
+                      <div class="work-top">
+                          <span class="work-num">F03</span>
+                          <span class="work-domain">TOURISM PLATFORM</span>
+                          <span class="work-badge">FREELANCE PROJECT</span>
+                      </div>
+                      <h3>ElmalahTour</h3>
+                      <p class="work-intro">An admin dashboard and customer-facing website for a French tourism company, with authentication, Spatie role and permission management, and email functionality.</p>
+                      <ul class="project-highlights">
+                          <li>Role-based access and permission control</li>
+                          <li>Admin and customer-facing functionality</li>
+                      </ul>
+                      <div class="tag-list"><span>Laravel</span><span>Spatie</span><span>Authentication</span><span>Email</span></div>
+                  </article>
+        </div>
+
+              <div class="projects-grid" style="margin-top:18px">
 
                   <!-- 06 - Graduation Project -->
                   <article class="project-card project-wide reveal">
@@ -818,19 +741,18 @@
                           </a>
                       </div>
                   </article>
-
               </div>
 
               <p class="projects-note">
-                  CommerceHub and the Order &amp; Promotion API are personal projects with public
-                  source code. The company projects are described separately in the Commercial Work section above.
+                  CommerceHub and the Order &amp; Promotion API are personal projects with public source code.
+                  The projects marked Company Project belong to the company and its clients, so they are shown without names, screenshots or source links. I am happy to walk through the architecture of any of them in an interview.
               </p>
 
           </div>
       </section>
     <section class="section-pad section-border" id="approach">
       <div class="container">
-        <div class="section-heading reveal"><span class="section-index">06 / MY APPROACH</span><h2>How I approach <span class="gradient-text">the work.</span></h2><p>I focus on the details that help an application stay useful after the first release.</p></div>
+        <div class="section-heading reveal"><span class="section-index">05 / MY APPROACH</span><h2>How I approach <span class="gradient-text">the work.</span></h2><p>I focus on the details that help an application stay useful after the first release.</p></div>
         <div class="approach-grid">
           <article class="approach-card reveal"><span class="approach-symbol">⌘</span><div><h3>Structured development</h3><p>Organizing Laravel code around clear responsibilities, validation, reusable logic, and consistent API responses.</p></div></article>
           <article class="approach-card reveal"><span class="approach-symbol">◈</span><div><h3>Data-aware decisions</h3><p>Designing relationships and queries with attention to correctness, maintainability, and performance.</p></div></article>
@@ -842,10 +764,10 @@
 
     <section class="section-pad section-border" id="education">
       <div class="container education-grid">
-        <div class="section-heading reveal"><span class="section-index">07 / EDUCATION</span><h2>Always <span class="gradient-text">learning.</span></h2></div>
+        <div class="section-heading reveal"><span class="section-index">06 / EDUCATION</span><h2>Always <span class="gradient-text">learning.</span></h2></div>
         <div class="education-column">
           <div class="education-card reveal"><div class="education-icon">⌂</div><div><span class="education-date">JUL 2022</span><h3>Bachelor of Computer Science</h3><p>Ain Shams University</p><span class="education-grade">Graduation Project — Excellent</span></div></div>
-          <div class="language-card reveal"><span class="section-index">LANGUAGES</span><div><strong>Arabic</strong><span>Native</span></div><div><strong>English</strong><span>Intermediate</span></div></div>
+          <div class="language-card reveal"><span class="section-index">LANGUAGES</span><div><strong>Arabic</strong><span>Native</span></div><div><strong>English</strong><span>Professional working proficiency</span></div></div>
         </div>
       </div>
     </section>
@@ -853,7 +775,7 @@
     <section class="contact-section section-pad" id="contact">
       <div class="container">
         <div class="contact-card reveal">
-          <span class="section-index">08 / GET IN TOUCH</span>
+          <span class="section-index">07 / GET IN TOUCH</span>
           <h2>Have a project in mind?<br><span class="gradient-text">Let's build something good.</span></h2>
           <p>I'm open to opportunities and collaborations where I can contribute, learn, and build useful products.</p>
           <a class="btn-primary-custom" href="mailto:mennagalal0193@gmail.com">Say hello <span>↗</span></a>
